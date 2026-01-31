@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Project One</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <!-- Navbar Section Start -->
+    <nav class="navbar navbar-expand-lg bg-white position-fixed top-0 w-100 z-1 px-4">
+        <div class="container">
+
+            <!-- Brand -->
+            <a class="navbar-brand fw-bold text-primary" href="#">Mim</a>
+
+            <!-- Toggle -->
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto gap-2 align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link text-primary fw-bold" href="#">Home</a>
+                    </li>
+
+                    <!-- About -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="#">
+                            About <i class="bi bi-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li>Company Overview</li>
+                            <li>Mission & Vision</li>
+                            <li>Our Team</li>
+                        </ul>
+                    </li>
+
+                    <!-- Blog -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="#">
+                            Blog <i class="bi bi-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li>Latest News</li>
+                            <li>Tech Articles</li>
+                            <li>Design Ideas</li>
+                        </ul>
+                    </li>
+
+                    <!-- Service -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="#">
+                            Service <i class="bi bi-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li>Web Development</li>
+                            <li>UI / UX Design</li>
+                            <li>SEO Service</li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+
+                    <!-- Buttons -->
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-info text-white">Login</button>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <button class="btn btn-info text-white">Sign Up</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Navbar Section End -->
+
+    <!-- hero Section Start -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Left Content -->
+                <div class="col-lg-6 text-center text-lg-start">
+                    <h1 class="hero-title" data-aos="fade-down" data-aos-duration="1500">
+                        Build Modern <br>
+                        <span>Web Experience</span>
+                    </h1>
+                    <p class="hero-text" data-aos="fade-up" data-aos-duration="1500">
+                        We help businesses grow with modern web design,
+                        clean UI/UX and scalable solutions.
+                    </p>
+
+                    <div class="hero-btns">
+                        <a href="#" class="btn btn-info text-white me-2" data-aos="fade-down"
+                            data-aos-duration="1500">Get
+                            Started</a>
+                        <a href="#" class="btn btn-outline-info" data-aos="fade-up" data-aos-duration="1500"
+                            data-aos-delay="300">Learn More</a>
+                    </div>
+                </div>
+
+                <!-- Right Image -->
+                <div class="col-lg-6 text-center mt-4 mt-lg-0">
+                    <img src="./office time tia.png" class="img-fluid hero-img" data-aos="zoom-in"
+                        data-aos-duration="1500" alt="Hero Image">
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- hero Section End -->
+
+    <!-- Blog Section Start -->
+    <section class="blog-section">
+        <div class="container">
+
+            <!-- Section Title -->
+            <div class="text-center mb-5" data-aos="fade-down" data-aos-duration="1500">
+                <h2 class="section-title">Latest Blog</h2>
+                <p class="section-subtitle">
+                    Read our latest articles, tips and updates
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Blog Card 1 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1500">
+                    <div class="blog-card">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Blog Image">
+                        <div class="blog-content">
+                            <span class="blog-date">12 Aug 2025</span>
+                            <h5>Modern Web Design Trends</h5>
+                            <p>
+                                Discover the latest web design trends that
+                                improve user experience.
+                            </p>
+                            <a href="#">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Card 2 -->
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration="1500">
+                    <div class="blog-card">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Blog Image">
+                        <div class="blog-content">
+                            <span class="blog-date">05 Aug 2025</span>
+                            <h5>UI/UX Best Practices</h5>
+                            <p>
+                                Learn how clean UI/UX design helps businesses
+                                grow faster.
+                            </p>
+                            <a href="#">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Card 3 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-down" data-aos-duration="1500">
+                    <div class="blog-card">
+                        <img src="https://images.unsplash.com/photo-1508780709619-79562169bc64" alt="Blog Image">
+                        <div class="blog-content">
+                            <span class="blog-date">28 Jul 2025</span>
+                            <h5>SEO Tips for Beginners</h5>
+                            <p>
+                                Simple SEO techniques that help your website
+                                rank higher on Google.
+                            </p>
+                            <a href="#">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-down" data-aos-duration="1500">
+                    <div class="blog-card">
+                        <img src="https://images.unsplash.com/photo-1508780709619-79562169bc64" alt="Blog Image">
+                        <div class="blog-content">
+                            <span class="blog-date">28 Jul 2025</span>
+                            <h5>SEO Tips for Beginners</h5>
+                            <p>
+                                Simple SEO techniques that help your website
+                                rank higher on Google.
+                            </p>
+                            <a href="#">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration="1500">
+                    <div class="blog-card">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Blog Image">
+                        <div class="blog-content">
+                            <span class="blog-date">05 Aug 2025</span>
+                            <h5>UI/UX Best Practices</h5>
+                            <p>
+                                Learn how clean UI/UX design helps businesses
+                                grow faster.
+                            </p>
+                            <a href="#">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1500">
+                    <div class="blog-card">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Blog Image">
+                        <div class="blog-content">
+                            <span class="blog-date">12 Aug 2025</span>
+                            <h5>Modern Web Design Trends</h5>
+                            <p>
+                                Discover the latest web design trends that
+                                improve user experience.
+                            </p>
+                            <a href="#">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Blog Section End -->
+
+    <!-- Service Section Start -->
+    <section class="service-section">
+        <div class="container">
+
+            <!-- Section Title -->
+            <div class="text-center mb-5" data-aos="fade-down" data-aos-duration="1500">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">
+                    We provide high quality services to grow your business
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Service Card 1 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1500">
+                    <div class="service-card text-center">
+                        <div class="service-icon">
+                            <i class="bi bi-laptop"></i>
+                        </div>
+                        <h5>Web Development</h5>
+                        <p>
+                            Modern, responsive and fast websites built
+                            with clean code.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="300">
+                    <div class="service-card text-center">
+                        <div class="service-icon">
+                            <i class="bi bi-palette"></i>
+                        </div>
+                        <h5>UI / UX Design</h5>
+                        <p>
+                            User friendly designs that improve user
+                            experience.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="500">
+                    <div class="service-card text-center">
+                        <div class="service-icon">
+                            <i class="bi bi-graph-up-arrow"></i>
+                        </div>
+                        <h5>SEO Optimization</h5>
+                        <p>
+                            SEO strategies that help your website
+                            rank higher.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Service Section Start -->
+
+    <!-- Contact Section Start -->
+    <section class="contact-section">
+        <div class="container">
+
+            <!-- Section Title -->
+            <div class="text-center mb-5" data-aos="fade-up" data-aos-duration="1500">
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">
+                    Have any questions? We'd love to hear from you
+                </p>
+            </div>
+
+            <div class="row g-4 align-items-center">
+
+                <!-- Contact Info -->
+                <div class="col-lg-5" data-aos="fade-right" data-aos-duration="1500">
+                    <div class="contact-info">
+                        <h4>Get In Touch</h4>
+                        <p>
+                            Feel free to contact us for any project or
+                            collaboration.
+                        </p>
+
+                        <ul>
+                            <li>
+                                <i class="bi bi-geo-alt"></i>
+                                Rnagpur, Bangladesh
+                            </li>
+                            <li>
+                                <i class="bi bi-envelope"></i>
+                                alltimemim@gmail.com
+                            </li>
+                            <li>
+                                <i class="bi bi-telephone"></i>
+                                01784400984
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="col-lg-7" data-aos="fade-left" data-aos-duration="1500">
+                    <div class="contact-form">
+                        <form>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <input type="text" class="form-control" placeholder="Your Name">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <input type="email" class="form-control" placeholder="Your Email">
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <input type="text" class="form-control" placeholder="Subject">
+                            </div>
+
+                            <div class="mb-4">
+                                <textarea class="form-control" rows="5" placeholder="Your Message"></textarea>
+                            </div>
+
+                            <button class="btn btn-info text-white px-4">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section End -->
+
+    <!-- Footer Section Start -->
+    <footer class="footer-section">
+        <div class="container">
+
+            <div class="row g-4">
+
+                <!-- Brand Info -->
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="footer-logo">MyBrand</h4>
+                    <p class="footer-text">
+                        We build modern and scalable digital solutions
+                        to help businesses grow online.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="footer-title">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="footer-title">Services</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">UI / UX Design</a></li>
+                        <li><a href="#">SEO Optimization</a></li>
+                        <li><a href="#">Digital Marketing</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="footer-title">Newsletter</h6>
+                    <p class="footer-text">
+                        Subscribe to get latest updates and offers.
+                    </p>
+                    <form class="footer-form">
+                        <input type="email" placeholder="Your Email">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-bottom text-center mt-5">
+                <p>© 2026 Md Mim Islam. All Rights Reserved.</p>
+                <p>Create By Mim</p>
+            </div>
+
+        </div>
+    </footer>
+    <!-- Footer Section End -->
+
+    <!-- BootsTrap Cdn Link -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+</body>
+
+</html>
